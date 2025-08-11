@@ -14,6 +14,10 @@ footer{
 
 nav{
     background-color: antiquewhite;
+    display: flex;
+    flex-direction: row;
+    gap: 200px;
+    padding-left: 30%;
 }
 
 main{
@@ -27,5 +31,14 @@ footer{
 }
 
 header{
-    
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+header img{
+    height: 80px;
+    width: 80px;
+    margin-top: 0px;
+    gap: 10px;
 }
