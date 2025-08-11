@@ -1,0 +1,27 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+header, 
+nav,
+section,
+footer{
+    padding: 0px;
+    border-bottom: 1px solid #ddd;
+}
+
+nav{
+    background-color: antiquewhite;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+}
+
+footer{
+    text-align: center;
+    background-color: #eee;
+}
